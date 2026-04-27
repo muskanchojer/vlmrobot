@@ -1,0 +1,11 @@
+destination: "office pantry"
+camera_index: 0
+
+waypoints:
+  - landmark: "dustbin"
+    action: "turn_right"
+    description: "Small silver dustbin at the entry of another hall"
+
+  - landmark: "end wall"
+    action: "turn_left"
+    description: "The solid wall at the far end of the corridor — should fill most of the frame when close"
